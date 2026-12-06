@@ -15,6 +15,7 @@ A presentation that explains how to recognize phishing emails and fake websites,
 
 ## Files
 - Phishing_Training_Final.pptx: the presentation
-
+- Phishing_Training_Final.pdf: PDF version (viewable on GitHub)
+  
 ## Author
 Aman Zareef
